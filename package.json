@@ -1,0 +1,60 @@
+{
+  "name": "docuforge",
+  "version": "1.0.0",
+  "description": "Lightweight NodeJS CLI that turns any JavaScript or TypeScript repository into a polished, interactive documentation site with a single command",
+  "type": "module",
+  "bin": {
+    "docforge": "./bin/docforge.js"
+  },
+  "main": "./src/cli/index.js",
+  "files": [
+    "bin/",
+    "src/",
+    "templates/",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node bin/docforge.js build",
+    "dev": "node bin/docforge.js dev",
+    "init": "node bin/docforge.js init",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "lint": "eslint src/ bin/",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "documentation",
+    "docs",
+    "generator",
+    "jsdoc",
+    "cli",
+    "static-site"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "js-yaml": "^4.1.0",
+    "chokidar": "^3.6.0",
+    "express": "^4.18.2",
+    "lunr": "^2.3.9",
+    "esbuild": "^0.20.0",
+    "sharp": "^0.33.2",
+    "typescript": "^5.4.0",
+    "@typescript-eslint/typescript-estree": "^7.0.0",
+    "ora": "^8.0.1",
+    "glob": "^10.3.10",
+    "fs-extra": "^11.2.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "vitest": "^1.3.0",
+    "@playwright/test": "^1.42.0",
+    "eslint": "^8.57.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
